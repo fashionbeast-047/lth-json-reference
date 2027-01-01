@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Validation & API Schema Debugging Guide (2027)</title>
+  <meta name="description" content="How to catch trailing commas, encoding mismatches, and nested schema errors quickly during API debugging.">
+  <meta name="robots" content="index, follow">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.65; }
+    header { background: #0f172a; color: #ffffff; padding: 2.4rem 1.25rem; text-align: center; }
+    .badge { display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; background: rgba(255,255,255,0.16); padding: 0.25rem 0.75rem; border-radius: 999px; margin-bottom: 0.75rem; text-transform: uppercase; }
+    header h1 { margin: 0 auto 0.6rem; max-width: 780px; font-size: clamp(1.55rem, 3vw, 2.15rem); }
+    header p { margin: 0 auto; max-width: 680px; color: rgba(255,255,255,0.88); }
+    main { max-width: 840px; margin: 2rem auto; padding: 0 1.25rem 3rem; display: grid; gap: 1.25rem; }
+    section { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem 1.75rem; }
+    h2 { margin-top: 0; font-size: 1.22rem; color: #0f172a; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    code, pre { background: #f1f5f9; border-radius: 6px; font-family: Consolas, monospace; font-size: 0.9rem; }
+    code { padding: 0.1rem 0.35rem; }
+    pre { padding: 0.85rem; overflow-x: auto; }
+    a { color: #0f172a; text-decoration: underline; }
+    a:hover { text-decoration: none; }
+    .callout { background: #fef3c7; border-left: 4px solid #d97706; padding: 0.75rem 1rem; border-radius: 6px; font-size: 0.92rem; }
+    footer { text-align: center; padding: 1.25rem 1rem 2.5rem; color: #64748b; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">API Reference</div>
+    <h1>JSON Validation & Payload Debugging Guide</h1>
+    <p>A short desk reference for spotting syntax defects and reading nested API responses cleanly.</p>
+  </header>
+  <main><section><h2>1. Most Frequent JSON Syntax Errors</h2><ul><li><strong>Trailing commas:</strong> Valid in JavaScript object literals, strictly invalid in JSON.</li><li><strong>Single quotes:</strong> Both keys and string values must use double quotes (<code>"key": "value"</code>).</li><li><strong>Comments:</strong> Standard JSON does not allow <code>//</code> or <code>/* */</code> comments.</li><li><strong>Unescaped control characters:</strong> Line breaks and tabs inside strings must be escaped (<code>\n</code>, <code>\t</code>).</li></ul></section>
+<section><h2>2. Formatting Before Debugging</h2><p>When comparing two API responses or reading deeply nested webhook bodies, pretty-printing exposes structural bugs immediately. For quick browser-side inspection of non-sensitive payloads, use a local <a href="https://www.livetechhacks.com/tools/json-formatter/">JSON formatter and validator</a>.</p></section>
+<section><h2>3. Standards & Specifications</h2><p>Review formal grammar definitions in <a href="https://datatracker.ietf.org/doc/html/rfc8259" rel="noopener">IETF RFC 8259</a> and parser behavior inside the <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON" rel="noopener">MDN JSON reference</a>.</p></section></main>
+  <footer><p>Updated 2027 &bull; Open API debugging reference.</p></footer>
+</body>
+</html>
